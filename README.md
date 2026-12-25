@@ -1,3 +1,4 @@
+
 # 【Your project title】
 
 【Write 2–3 sentences in your own words: what this platform does and who uses it.】
@@ -33,3 +34,6 @@ Open http://localhost:3000
 
 ## Honesty declaration
 【Copy the declaration from Section 10.4 of the assignment and tick each box yourself】
+# React_and_nextJS_project
+React and next js project
+
